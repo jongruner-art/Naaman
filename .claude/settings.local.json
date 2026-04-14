@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(wsl --status)",
+      "Bash(dir \"C:\\\\Cursor Apps\\\\App 2\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "mcp__mcp-registry__search_mcp_registry"
+    ]
+  }
+}
